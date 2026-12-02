@@ -1,16 +1,22 @@
 # Melowave Privacy Policy
 
-_Last updated: December 1, 2026_
+_Last updated: December 2, 2026_
 
 Melowave is a music player for iPhone, iPad, Mac and Apple Watch. This policy explains what happens to your information when you use it.
 
 ## The short version
 
-Melowave does not collect, store or share any personal information. There are no accounts, no analytics, no advertising and no tracking. Your music and settings stay on your devices.
+Melowave does not collect, store or share any personal information. There are no accounts, no analytics, no advertising and no tracking. Your music and settings stay on your devices and, if you use iCloud Sync, in your own iCloud account.
 
 ## Your music and library
 
-Songs you import, your playlists, favourites, equalizer settings and playback history are stored only on your device, in Melowave's own storage. When you copy songs to Apple Watch, they go directly from your iPhone to your watch. We never receive your files or your library.
+Songs you import, your playlists, favourites, equalizer settings and playback history are stored on your device, in Melowave's own storage. When you copy songs to Apple Watch, they go directly from your iPhone to your watch. We never receive your files or your library.
+
+## iCloud Sync and Continue Listening
+
+If you're signed in to iCloud, Melowave keeps your imported songs, their artwork, your favourites and your playlists the same on your iPhone, iPad and Mac by storing them in Melowave's private folder in **your own iCloud Drive**. Each device also saves the song and position you last played there, so another of your devices can offer to continue from the same moment, and your Apple Watch exchanges this directly with your iPhone. This data is stored by Apple under your Apple Account, uses your iCloud storage, and is covered by Apple's privacy policy. We can't access it. You can turn iCloud Sync off at any time in Melowave's Settings, and manage or delete the data in your device's iCloud settings. Songs from folders and servers you add as sources are never uploaded.
+
+Handoff works the same way: when you continue listening on another nearby device, the system passes the current song and position between your devices.
 
 ## Library sources (folders, network drives, WebDAV and media servers)
 
