@@ -1,16 +1,16 @@
 # Melowave Privacy Policy
 
-_Last updated: December 2, 2026_
+_Last updated: December 3, 2026_
 
 Melowave is a music player for iPhone, iPad, Mac and Apple Watch. This policy explains what happens to your information when you use it.
 
 ## The short version
 
-Melowave does not collect, store or share any personal information. There are no accounts, no analytics, no advertising and no tracking. Your music and settings stay on your devices and, if you use iCloud Sync, in your own iCloud account.
+Melowave does not collect, store or share any personal information. There are no accounts, no analytics, no advertising and no tracking. Your music and settings stay on your devices and, if you use iCloud Sync, in your own iCloud account. The only time we receive anything from you is when you choose to email us.
 
 ## Your music and library
 
-Songs you import, your playlists, favourites, equalizer settings and playback history are stored on your device, in Melowave's own storage. When you copy songs to Apple Watch, they go directly from your iPhone to your watch. We never receive your files or your library.
+Songs you import, your playlists, favourites, equalizer settings, playback history and your radio favourites, recent, custom and hidden stations are stored on your device, in Melowave's own storage. When you copy songs to Apple Watch, they go directly from your iPhone to your watch. We never receive your files or your library.
 
 ## iCloud Sync and Continue Listening
 
@@ -35,6 +35,18 @@ These requests contain no identifiers about you. Like any internet connection, t
 ## Purchases
 
 Subscriptions and the lifetime purchase are processed by Apple through the App Store. Melowave receives only Apple's confirmation of what you are entitled to, which it uses to unlock playback. We do not receive your name, email address or payment details. You can manage or cancel a subscription in your Apple Account settings.
+
+## Emails you send us
+
+Settings › About › Contact Support and a station's **Report a Problem** open a new email in your own mail app, addressed to us. Nothing is sent unless you send it. If you do, we receive your email address, your message and, for a station report, the station's name, directory ID and stream address. We use these only to reply to you and to fix or remove the station, and we delete them when they're no longer needed. You can ask us to delete them at any time.
+
+## Crash reports from Apple
+
+If you've chosen in your device's settings to share analytics with app developers, Apple may send us anonymous crash and usage reports for Melowave. These don't identify you, and you can turn the setting off in Settings › Privacy & Security › Analytics & Improvements.
+
+## Deleting your data
+
+Deleting Melowave removes everything it stores on that device. To remove synced data, turn off iCloud Sync and delete Melowave's data in your iCloud settings. To delete any emails you've sent us, write to the address below.
 
 ## Children
 
